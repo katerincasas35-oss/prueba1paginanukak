@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Google+Sans:wght@400;700&display=swap');
+
+body {
+    background: linear-gradient(180deg, #0a2e1c, #143d2a);
+    color: #f5e6c8;
+    font-family: "Google Sans", sans-serif;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: 42px;
+    color: #f4c95d;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.intro {
+    font-size: 20px;
+    color: #b7e4c7;
+}
+
+.project {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+button {
+    background: #2d6a4f;
+    border: none;
+    padding: 14px 30px;
+    margin-top: 20px;
+    color: white;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "Oswald", sans-serif;
+}
+
+button:hover {
+    background: #40916c;
+}
+
+.start-btn {
+    background-color: #B61F24;
+}
+
+.start-btn:hover {
+    background-color: #cd2329;
+}
+
+/* GAME STYLE */
+#game {
+    max-width: 700px;
+    margin: auto;
+}
+
+#choices button {
+    margin: 8px;
+}
+
+/* HOJAS ANIMADAS */
+.leaf {
+    position: fixed;
+    top: -100px;
+    font-size: 30px;
+    opacity: 0.3;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    from {
+        transform: translateY(-100px) rotate(0deg);
+    }
+
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+.scene-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+#progressBar {
+    width: 100%;
+    background: #1b4332;
+    height: 12px;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #f4c95d;
+    border-radius: 6px;
+    transition: 0.5s;
+}
+
+/* Intro Styles */
+.intro-container {
+    background-color: rgba(20, 61, 42, 0.9);
+    /* Dark semi-transparent background */
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    margin-top: 50px;
+}
+
+.intro-container h1 {
+    margin-bottom: 2rem;
+}
+
+.intro-container p {
+    margin-bottom: 1.5rem;
+}
